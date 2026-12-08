@@ -2,7 +2,7 @@
 
 **Python · RAG · Agentes de IA · MCP · SQL · Azure OpenAI · Copilot Studio · Power Platform**
 
-Engenheiro de Software (~4 anos em desenvolvimento e dados, últimos ~2 anos focados em **IA Generativa em produção**, automação corporativa e governança). Formado em Engenharia de Software e Mestrando em Informática (PPGI) pela **UTFPR**.
+Engenheiro de Software (4 anos em desenvolvimento e dados, últimos 2 anos focados em **IA Generativa em produção**, automação corporativa e governança). Formado em Engenharia de Software e Mestrando em Informática (PPGI) pela **UTFPR**.
 
 - **Impacto em produção:** redução de **75% nos custos operacionais** em plataforma de IA Generativa para operação de campo B2B (`Databricks + SQL + RAG + Azure OpenAI + MCP + RBAC/LGPD`); solução corporativa nacional na **L'Oréal** atendendo 4 marcas e centenas de usuários (`Power Platform + Copilot Studio + Azure OpenAI + Power BI + Teams + RBAC`).
 - **Competições & Pesquisa:** 1º Lugar **Hackathon Tereos** (`ProcessCollect`) · 1º Lugar **Ideathon HackaSUN** · 3º Lugar **Hackabee 2024** · 4º Lugar **AgroHub (Sicredi/Sebrae)** · TCC em Autoria Estruturada de Prompts (14 etapas).
