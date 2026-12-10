@@ -17,7 +17,7 @@ Engenheiro de Software (4 anos em desenvolvimento e dados, últimos 2 anos focad
 
 - **Impacto em produção:** redução de **75% nos custos operacionais** em plataforma de IA Generativa para operação de campo B2B (`Databricks + SQL + RAG + Azure OpenAI + MCP + RBAC/LGPD`); solução corporativa nacional na **L'Oréal** atendendo 4 marcas e centenas de usuários (`Power Platform + Copilot Studio + Azure OpenAI + Power BI + Teams + RBAC`).
 - **Competições & Pesquisa:** 1º Lugar **Hackathon Tereos** (`ProcessCollect`) · 1º Lugar **Ideathon HackaSUN** · 3º Lugar **Hackabee 2024** · 4º Lugar **AgroHub (Sicredi/Sebrae)** · TCC em Autoria Estruturada de Prompts (14 etapas).
-- **Disponibilidade:** Aberto a oportunidades em **Engenharia de Software, Dados e IA Generativa** (Híbrido / Remoto).
+- **Disponibilidade:** Aberto a oportunidades CLT em **Engenharia de Software, Dados / ETL e IA Generativa** (Início imediato · Remoto, Híbrido ou Presencial).
 - **Contato:** [LinkedIn](https://www.linkedin.com/in/gabrielcau/) · `gabrieldepvc@gmail.com`
 
 ---
@@ -37,6 +37,6 @@ Engenheiro de Software (4 anos em desenvolvimento e dados, últimos 2 anos focad
 
 ## Stack Principal
 
-- **IA Generativa & Agentes:** LLMs, RAG, Agentes / Multi-agentes, MCP (Model Context Protocol), Prompt Engineering, Guardrails (LGPD/PII) & Evals.
-- **Engenharia & Dados:** Python, FastAPI, APIs REST, SQL, Databricks, Docker, Git/GitHub, Pytest & CI/CD.
-- **Ecossistema Microsoft & Automação:** Azure OpenAI, Microsoft Azure, Copilot Studio, Power Platform (Power Automate, Power BI), Teams & Governança (RBAC/LGPD).
+- **IA Generativa & Agentes:** LLMs, RAG, Agentes / Multi-agentes, MCP (Model Context Protocol), LangChain / LangFlow, Prompt Engineering, Guardrails (LGPD/PII) & Evals.
+- **Engenharia & Dados:** Python, FastAPI, APIs REST, SQL, Databricks, Apache Spark, Pipelines ETL/ELT, Docker, Git/GitHub, Pytest & CI/CD.
+- **Ecossistema Microsoft & Automação:** Azure OpenAI, Microsoft Azure, Copilot Studio, Power Platform (Power Automate, Power BI), Teams, n8n & Governança (RBAC/LGPD).

@@ -17,7 +17,7 @@ Software Engineer with **4 years of experience in software development and data*
 
 - **Production Impact:** **75% reduction in operational costs** on a Generative AI platform for B2B field operations (`Databricks + SQL + RAG + Azure OpenAI + MCP + RBAC/LGPD`); nationwide enterprise solution at **L'Oréal** serving 4 brands and hundreds of users (`Power Platform + Copilot Studio + Azure OpenAI + Power BI + Teams + RBAC`).
 - **Competitions & Research:** 1st Place **Hackathon Tereos** (`ProcessCollect`) · 1st Place **Ideathon HackaSUN** · 3rd Place **Hackabee 2024** · 4th Place **AgroHub (Sicredi/Sebrae)** · B.Sc. Thesis on Structured Prompt Authoring (14 stages).
-- **Availability:** Open to **Software Engineering, Data & Generative AI** roles (Hybrid / Remote).
+- **Availability:** Open to **Software Engineering, Data / ETL & Generative AI** roles (Full-time / Immediate start · Remote, Hybrid, or On-site).
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/gabrielcau/) · `gabrieldepvc@gmail.com`
 
 ---
@@ -37,6 +37,6 @@ Software Engineer with **4 years of experience in software development and data*
 
 ## Core Stack
 
-- **Generative AI & Agents:** LLMs, RAG, AI Agents / Multi-Agent Systems, MCP (Model Context Protocol), Prompt Engineering, Guardrails (LGPD/PII), and Evals.
-- **Engineering & Data:** Python, FastAPI, REST APIs, SQL, Databricks, Docker, Git/GitHub, Pytest, and CI/CD.
-- **Microsoft Ecosystem & Automation:** Azure OpenAI, Microsoft Azure, Copilot Studio, Power Platform (Power Automate, Power BI), Teams, and Governance (RBAC/LGPD).
+- **Generative AI & Agents:** LLMs, RAG, AI Agents / Multi-Agent Systems, MCP (Model Context Protocol), LangChain / LangFlow, Prompt Engineering, Guardrails (LGPD/PII), and Evals.
+- **Engineering & Data:** Python, FastAPI, REST APIs, SQL, Databricks, Apache Spark, ETL/ELT Pipelines, Docker, Git/GitHub, Pytest, and CI/CD.
+- **Microsoft Ecosystem & Automation:** Azure OpenAI, Microsoft Azure, Copilot Studio, Power Platform (Power Automate, Power BI), Teams, n8n, and Governance (RBAC/LGPD).
