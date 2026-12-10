@@ -17,6 +17,7 @@ Engenheiro de Software (4 anos em desenvolvimento e dados, últimos 2 anos focad
 
 - **Impacto em produção:** redução de **75% nos custos operacionais** em plataforma de IA Generativa para operação de campo B2B (`Databricks + SQL + RAG + Azure OpenAI + MCP + RBAC/LGPD`); solução corporativa nacional na **L'Oréal** atendendo 4 marcas e centenas de usuários (`Power Platform + Copilot Studio + Azure OpenAI + Power BI + Teams + RBAC`).
 - **Competições & Pesquisa:** 1º Lugar **Hackathon Tereos** (`ProcessCollect`) · 1º Lugar **Ideathon HackaSUN** · 3º Lugar **Hackabee 2024** · 4º Lugar **AgroHub (Sicredi/Sebrae)** · TCC em Autoria Estruturada de Prompts (14 etapas).
+- **Disponibilidade:** Aberto a oportunidades em **Engenharia de Software, Dados e IA Generativa** (Híbrido / Remoto).
 - **Contato:** [LinkedIn](https://www.linkedin.com/in/gabrielcau/) · `gabrieldepvc@gmail.com`
 
 ---
