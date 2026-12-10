@@ -17,6 +17,7 @@ Software Engineer with **4 years of experience in software development and data*
 
 - **Production Impact:** **75% reduction in operational costs** on a Generative AI platform for B2B field operations (`Databricks + SQL + RAG + Azure OpenAI + MCP + RBAC/LGPD`); nationwide enterprise solution at **L'Oréal** serving 4 brands and hundreds of users (`Power Platform + Copilot Studio + Azure OpenAI + Power BI + Teams + RBAC`).
 - **Competitions & Research:** 1st Place **Hackathon Tereos** (`ProcessCollect`) · 1st Place **Ideathon HackaSUN** · 3rd Place **Hackabee 2024** · 4th Place **AgroHub (Sicredi/Sebrae)** · B.Sc. Thesis on Structured Prompt Authoring (14 stages).
+- **Availability:** Open to **Software Engineering, Data & Generative AI** roles (Hybrid / Remote).
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/gabrielcau/) · `gabrieldepvc@gmail.com`
 
 ---
